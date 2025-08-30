@@ -1,0 +1,110 @@
+---- upload attempt 2025-08-30T08:55:52+02:00 ----
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => chamou.png
+            [full_path] => chamou.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\phpFC3E.tmp
+            [error] => 0
+            [size] => 4287
+        )
+
+)
+
+temp name exists: yes
+is_uploaded_file: yes
+upload_tmp_dir: C:\xampp\tmp
+targetDir: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/
+targetDir exists: yes
+targetDir writable: yes
+moved to: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/8513f7230b61484b.png
+---- upload attempt 2025-08-30T08:58:53+02:00 ----
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 8513f7230b61484b.png
+            [full_path] => 8513f7230b61484b.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\phpBEB9.tmp
+            [error] => 0
+            [size] => 4287
+        )
+
+)
+
+temp name exists: yes
+is_uploaded_file: yes
+upload_tmp_dir: C:\xampp\tmp
+targetDir: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/
+targetDir exists: yes
+targetDir writable: yes
+moved to: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/fc95a1a70288b5bc.png
+---- upload attempt 2025-08-30T08:59:04+02:00 ----
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 8513f7230b61484b.png
+            [full_path] => 8513f7230b61484b.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\phpE9F1.tmp
+            [error] => 0
+            [size] => 4287
+        )
+
+)
+
+temp name exists: yes
+is_uploaded_file: yes
+upload_tmp_dir: C:\xampp\tmp
+targetDir: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/
+targetDir exists: yes
+targetDir writable: yes
+moved to: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/afe7255eb46e609c.png
+---- upload attempt 2025-08-30T08:59:12+02:00 ----
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 8513f7230b61484b.png
+            [full_path] => 8513f7230b61484b.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php6F0.tmp
+            [error] => 0
+            [size] => 4287
+        )
+
+)
+
+temp name exists: yes
+is_uploaded_file: yes
+upload_tmp_dir: C:\xampp\tmp
+targetDir: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/
+targetDir exists: yes
+targetDir writable: yes
+moved to: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/ae72599ad1794b4c.png
+---- upload attempt 2025-08-30T09:07:25+02:00 ----
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => jabon.png
+            [full_path] => jabon.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php8F07.tmp
+            [error] => 0
+            [size] => 56872
+        )
+
+)
+
+temp name exists: yes
+is_uploaded_file: yes
+upload_tmp_dir: C:\xampp\tmp
+targetDir: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/
+targetDir exists: yes
+targetDir writable: yes
+moved to: C:\xampp\htdocs\tiendaVSCR (2)\tiendaVSCR\backend\api\productos/../../frontend/assets/img/5aa34861cbf70a12.png
